@@ -10,16 +10,16 @@
 <meta property="og:url" content="https://christmas.vrpaidata.in/">
 <meta property="og:title" content="🎄 இனிய கிறிஸ்துமஸ் நல்வாழ்த்துக்கள்! | Christmas Magic 2026">
 <meta property="og:description" content="உங்களுக்காக ஓர் அழகான Christmas Magic Surprise காத்திருக்கிறது! 🎁❄️ இந்த இணைப்பைத் திறந்து அந்த மகிழ்ச்சியான தருணத்தை அனுபவியுங்கள்.">
-<meta property="og:image" content="https://christmas.vrpaidata.in/og-christmas.png?v=3">
-<meta property="og:image:secure_url" content="https://christmas.vrpaidata.in/og-christmas.png?v=3">
-<meta property="og:image:type" content="image/png">
-<meta property="og:image:width" content="1672">
-<meta property="og:image:height" content="941">
+<meta property="og:image" content="https://christmas.vrpaidata.in/og-christmas-preview.jpg?v=4">
+<meta property="og:image:secure_url" content="https://christmas.vrpaidata.in/og-christmas-preview.jpg?v=4">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Merry Christmas 2026 from VRPAIData">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="🎄 இனிய கிறிஸ்துமஸ் நல்வாழ்த்துக்கள்! | Christmas Magic 2026">
 <meta name="twitter:description" content="உங்களுக்காக ஓர் அழகான Christmas Magic Surprise காத்திருக்கிறது! 🎁❄️">
-<meta name="twitter:image" content="https://christmas.vrpaidata.in/og-christmas.png?v=3">
+<meta name="twitter:image" content="https://christmas.vrpaidata.in/og-christmas-preview.jpg?v=4">
 <title>Christmas Magic 2026 | VRPAIData</title>
 <style>
 :root{--gold:#ffe5a0;--ice:#bcecff}*{box-sizing:border-box}
@@ -222,7 +222,7 @@ $("giftTouch").onclick=()=>{
  $("nameScreen").classList.remove("hidden");
 };
 function makeUrl(name){
- const u=new URL(location.href);u.search="";u.hash="";u.searchParams.set("from",name);return u.toString();
+ const u=new URL(location.href);u.search="";u.hash="";u.searchParams.set("from",name);u.searchParams.set("v","4");return u.toString();
 }
 $("makeLink").onclick=()=>{
  const name=$("senderName").value.trim();
@@ -232,14 +232,24 @@ $("makeLink").onclick=()=>{
  playScene("santa-sleigh.mp4",()=>showShare(name));
 };
 function shareText(name){
- return `🎄 இனிய கிறிஸ்துமஸ் நல்வாழ்த்துக்கள்! 🎅✨
+ return `🎄 *இனிய கிறிஸ்துமஸ் நல்வாழ்த்துக்கள்!* 🎅✨
 
-உங்களுக்காக ஓர் அழகான Christmas Magic Surprise காத்திருக்கிறது! 🎁❄️
+உங்களுக்காக ஓர் அழகான *Christmas Magic Surprise* காத்திருக்கிறது! 🎁❄️
 
-இந்த இணைப்பைத் திறந்து அந்த மகிழ்ச்சியான தருணத்தை அனுபவியுங்கள்.
+இந்த முறை வெறும் வாழ்த்து மட்டும் இல்லை... ஒரு சின்ன Christmas Adventure! ❤️
+
+🎅 Santa-வை சந்தியுங்கள்!
+📱 உங்கள் போனை Shake செய்யுங்கள்!
+🎁 உங்களுக்காகக் காத்திருக்கும் பரிசைத் திறந்து பாருங்கள்!
+
+✨ அந்த மகிழ்ச்சியான தருணத்தை அனுபவித்த பிறகு, உங்கள் பெயரில் நீங்களும் உங்கள் நண்பர்களுக்கு Christmas Surprise அனுப்பலாம்!
+
+👇 உங்கள் Christmas Magic பயணத்தை இப்போதே தொடங்குங்கள்!
+
+🎄
 
 அன்புடன்,
-${name}`;
+*${name}* ❤️`;
 }
 async function showShare(name){
  if(shareAttempted)return;
